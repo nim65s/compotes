@@ -36,7 +36,7 @@ ruff = ">=0.15.9,<0.18.0"
 optional = true
 
 [tool.poetry.group.prod.dependencies]
-gunicorn = ">=23,<27"
+gunicorn = ">=23,<28"
 psycopg2 = "^2.9.10"
 
 [tool.poetry.urls]
